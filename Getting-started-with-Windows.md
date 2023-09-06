@@ -1,6 +1,11 @@
-# Getting started with Windows 10
+# Getting started with Windows
 
-## Installing on Windows 10
+## Compatibility
+
+- [x] Windows 10
+- [x] Windows 11
+
+## Installing
 
 1. Create an `SSE` folder somewhere on your hard disk.
 2. Download `Source code (zip)` from the [latest release page](https://github.com/sound-scape-explorer/sound-scape-explorer/releases/latest).
@@ -57,7 +62,7 @@ choco install pnpm -y
 23. Enter the command `pnpm install:processing`. If you get an `nvidia-*`
     error, please use the command `pnpm install:processing:cpu`.
 
-## Running a campaign on Windows 10
+## Running a campaign
 
 1. Open the `SSE` folder in a file explorer.
 2. Go to your desired application version folder then navigate to
@@ -88,4 +93,4 @@ pnpm audio:front -- Z:\audio_folder_example
 ### Updating the application
 
 When using a new version of the application (via new zip file), you will need
-to start the [installation process](#installing-on-windows-10) from step 19.
+to start the [installation process](#installing) from step 19.
