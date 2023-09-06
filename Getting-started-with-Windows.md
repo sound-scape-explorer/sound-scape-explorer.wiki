@@ -8,48 +8,48 @@
 ## Installing libraries
 
 1. Search for the `PowerShell` application, right-click and `Run as Administrator`.
-1. Go to [chocolatey installation page](https://chocolatey.org/install) and
+2. Go to [chocolatey installation page](https://chocolatey.org/install) and
    copy the installation command. Then, paste it (with right click) in your
    augmented shell and press `Enter`.
-1. At the end of the installation, enter the command `choco --version` to
+3. At the end of the installation, enter the command `choco --version` to
    verify the installation.
-1. Elevate Windows execution policy:
+4. Elevate Windows execution policy:
 
 ```powershell
 Set-ExecutionPolicy RemoteSigned
 ```
 
-4. Install `Python`:
+5. Install `Python`:
 
 ```powershell
-choco install python3 --version=3.8.10 -y
+choco install python3 --version=3.10.13 -y
 ```
 
-5. Install `Node.js`:
+6. Install `Node.js`:
 
 ```powershell
 choco install nodejs --version=16.20.0 -y
 ```
 
-6. Install `ffmpeg`:
+7. Install `ffmpeg`:
 
 ```powershell
 choco install ffmpeg -y
 ```
 
-7. Install `pnpm`:
+8. Install `pnpm`:
 
 ```powershell
 choco install pnpm -y
 ```
 
-8. Close the shell window
-9. Go to [Microsft C++ Build Tools](https://visualstudio.microsoft.com/visual-cpp-build-tools/) and click on `Download Build Tools`
-10. Run the executable and continue with the installation until you get the
+9. Close the shell window
+10. Go to [Microsft C++ Build Tools](https://visualstudio.microsoft.com/visual-cpp-build-tools/) and click on `Download Build Tools`
+11. Run the executable and continue with the installation until you get the
     menu `Installing - Visual Studio Build Tools...`
-11. Tick `Desktop development with C++` and press `Install`. The installation
+12. Tick `Desktop development with C++` and press `Install`. The installation
     will take about 6 Gb of data.
-12. Once installed, you can close the Visual Studio Build Tools window.
+13. Once installed, you can close the Visual Studio Build Tools window.
 
 ## Installing SSE
 
