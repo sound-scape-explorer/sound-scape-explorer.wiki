@@ -5,7 +5,7 @@
 - [ ] Ubuntu 20.04
 - [x] Ubuntu 22.04
 
-## Installing libraries
+## Installing requirements
 
 1. Open a terminal.
 2. Install `curl` and `ffmpeg`:
