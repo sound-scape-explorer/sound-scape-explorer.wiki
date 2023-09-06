@@ -5,62 +5,63 @@
 - [x] Windows 10
 - [x] Windows 11
 
-## Installing
+## Installing libraries
 
-1. Create an `SSE` folder somewhere on your hard disk.
-2. Download `Source code (zip)` from the [latest release page](https://github.com/sound-scape-explorer/sound-scape-explorer/releases/latest).
-3. Extract the zip file into the freshly created `SSE` folder.
-4. Open the extracted application folder `sound-scape-explorer-v*`.
-5. Right click on `start-windows-shell-admin.ps1` and select `Run with
-PowerShell`.
-6. Go to [chocolatey installation page](https://chocolatey.org/install) and
+1. Search for the `PowerShell` application, right-click and `Run as Administrator`.
+1. Go to [chocolatey installation page](https://chocolatey.org/install) and
    copy the installation command. Then, paste it (with right click) in your
    augmented shell and press `Enter`.
-7. At the end of the installation, enter the command `choco --version` to
+1. At the end of the installation, enter the command `choco --version` to
    verify the installation.
-8. Elevate Windows execution policy:
+1. Elevate Windows execution policy:
 
 ```powershell
 Set-ExecutionPolicy RemoteSigned
 ```
 
-8. Install `Python`:
+4. Install `Python`:
 
 ```powershell
 choco install python3 --version=3.8.10 -y
 ```
 
-9. Install `Node.js`:
+5. Install `Node.js`:
 
 ```powershell
 choco install nodejs --version=16.20.0 -y
 ```
 
-10. Install `ffmpeg`:
+6. Install `ffmpeg`:
 
 ```powershell
 choco install ffmpeg -y
 ```
 
-12. Install `pnpm`:
+7. Install `pnpm`:
 
 ```powershell
 choco install pnpm -y
 ```
 
-14. Close the shell window
-15. Go to [Microsft C++ Build Tools](https://visualstudio.microsoft.com/visual-cpp-build-tools/) and click on `Download Build Tools`
-16. Run the executable and continue with the installation until you get the
+8. Close the shell window
+9. Go to [Microsft C++ Build Tools](https://visualstudio.microsoft.com/visual-cpp-build-tools/) and click on `Download Build Tools`
+10. Run the executable and continue with the installation until you get the
     menu `Installing - Visual Studio Build Tools...`
-17. Tick `Desktop development with C++` and press `Install`. The installation
+11. Tick `Desktop development with C++` and press `Install`. The installation
     will take about 6 Gb of data.
-18. Once installed, you can close the Visual Studio Build Tools window.
-19. Open back your application folder.
-20. Right click on `start-windows-shell.ps1` and `Run with PowerShell`.
-21. Enter the command `pnpm i`.
-22. Run `pnpm install:front`.
-23. Enter the command `pnpm install:processing`. If you get an `nvidia-*`
-    error, please use the command `pnpm install:processing:cpu`.
+12. Once installed, you can close the Visual Studio Build Tools window.
+
+## Installing SSE
+
+1. Create an `SSE` folder somewhere on your hard disk.
+2. Download `Source code (zip)` from the [latest release page](https://github.com/sound-scape-explorer/sound-scape-explorer/releases/latest).
+3. Extract the zip file into the freshly created `SSE` folder.
+4. Open the extracted application folder `sound-scape-explorer-v*`.
+5. Right click on `start-windows-shell.ps1` and `Run with PowerShell`.
+6. Enter the command `pnpm i`.
+7. Run `pnpm install:front`.
+8. Enter the command `pnpm install:processing`. If you get an `nvidia-*`
+   error, please use the command `pnpm install:processing:cpu`.
 
 ## Running a campaign
 
@@ -93,4 +94,4 @@ pnpm audio:front -- Z:\audio_folder_example
 ### Updating the application
 
 When using a new version of the application (via new zip file), you will need
-to start the [installation process](#installing) from step 19.
+to start the [installing SSE](#installing-sse) from step 2.
