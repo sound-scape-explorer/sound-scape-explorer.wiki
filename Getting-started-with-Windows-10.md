@@ -3,16 +3,22 @@
 ## Installing on Windows 10
 
 1. Create an `SSE` folder somewhere on your hard disk.
-2. Download `Source code (zip)` from the <a target="_blank" href="https://github.com/sound-scape-explorer/sound-scape-explorer/releases/latest">latest release page</a>.
+2. Download `Source code (zip)` from the [latest release page](https://github.com/sound-scape-explorer/sound-scape-explorer/releases/latest).
 3. Extract the zip file into the freshly created `SSE` folder.
 4. Open the extracted application folder `sound-scape-explorer-v*`.
 5. Right click on `start-windows-shell-admin.ps1` and select `Run with
 PowerShell`.
-6. Go to <a target="_blank" href="https://chocolatey.org/install">chocolatey
-   installation page</a> and copy the installation command. Then, paste it
-   (with right click) in your augmented shell and press `Enter`.
+6. Go to [chocolatey installation page](https://chocolatey.org/install) and
+   copy the installation command. Then, paste it (with right click) in your
+   augmented shell and press `Enter`.
 7. At the end of the installation, enter the command `choco --version` to
    verify the installation.
+8. Elevate Windows execution policy:
+
+```powershell
+Set-ExecutionPolicy RemoteSigned
+```
+
 8. Install `Python`:
 
 ```powershell
@@ -83,11 +89,3 @@ pnpm audio:front -- Z:\audio_folder_example
 
 When using a new version of the application (via new zip file), you will need
 to start the [installation process](#installing-on-windows-10) from step 19.
-
-### Getting a policy error in PowerShell
-
-Try using the following command and restart your process:
-
-```powershell
-Set-ExecutionPolicy RemoteSigned
-```
