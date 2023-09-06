@@ -1,0 +1,51 @@
+# Getting started with Ubuntu
+
+## Compatibility
+
+- [ ] Ubuntu 20.04
+- [x] Ubuntu 22.04
+
+## Installing libraries
+
+1. Open a terminal.
+2. Install `curl` and `ffmpeg`:
+
+```bash
+sudo apt install curl ffmpeg -y
+```
+
+3. Install `Python`:
+
+```bash
+sudo apt install software-properties-common -y && \
+sudo add-apt-repository ppa:deadsnakes/ppa && \
+sudo apt install python3.10 python3.10-distutils python3.10-dev python3-pip -y && \
+curl -sS https://bootstrap.pypa.io/get-pip.py | python3.10
+```
+
+4. Update `.bashrc`:
+
+```bash
+sudo update-alternatives --install /usr/bin/python python /usr/bin/python3.10 0 && \
+echo "alias python=python3.10" >> ~/.bashrc && \
+echo "alias pip=pip3" >> ~/.bashrc && \
+source ~/.bashrc
+```
+
+5. Install `Node.js`:
+
+```bash
+sudo apt update && \
+sudo apt install -y ca-certificates curl gnupg && \
+sudo mkdir -p /etc/apt/keyrings && \
+curl -fsSL https://deb.nodesource.com/gpgkey/nodesource-repo.gpg.key | sudo gpg --dearmor -o /etc/apt/keyrings/nodesource.gpg && \
+echo "deb [signed-by=/etc/apt/keyrings/nodesource.gpg] https://deb.nodesource.com/node_16.x nodistro main" | sudo tee /etc/apt/sources.list.d/nodesource.list && \
+sudo apt update && \
+sudo apt install nodejs -y
+```
+
+6. Install `pnpm`:
+
+```bash
+sudo npm -g i pnpm
+```
