@@ -5,7 +5,7 @@
 - [x] Windows 10
 - [x] Windows 11
 
-## Installing libraries
+## Installing requirements
 
 1. Search for the `PowerShell` application, right-click and `Run as Administrator`.
 2. Go to [chocolatey installation page](https://chocolatey.org/install) and
@@ -23,6 +23,7 @@ Set-ExecutionPolicy RemoteSigned
 
 ```powershell
 choco install python3 --version=3.10.13 -y
+choco install python3 --version=3.10.10 -y
 ```
 
 6. Install `Node.js`:
@@ -80,7 +81,7 @@ choco install pnpm -y
 9. You can now start [Audio](http://localhost:5531) and [Front](http://localhost:5530) modules:
 
 ```powershell
-pnpm audio:front -- Z:\audio_folder_example
+pnpm audio:front:windows -- Z:\audio_folder_example
 ```
 
 ## Side notes
