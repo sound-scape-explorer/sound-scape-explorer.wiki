@@ -23,7 +23,6 @@ Set-ExecutionPolicy RemoteSigned
 
 ```powershell
 choco install python3 --version=3.10.13 -y
-choco install python3 --version=3.10.10 -y
 ```
 
 6. Install `Node.js`:
