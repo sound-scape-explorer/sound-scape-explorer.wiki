@@ -1,4 +1,4 @@
-Tutorials:
+# Documentation
 
 - [Getting started with configuration](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/Getting-started-with-configuration)
 - [Getting started with MacOS](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/Getting-started-with-MacOS)
