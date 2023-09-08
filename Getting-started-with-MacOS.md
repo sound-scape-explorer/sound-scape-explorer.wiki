@@ -14,7 +14,7 @@ Go to [brew.sh](https://brew.sh/) and follow the instructions to install Homebre
 2. Install external libraries:
 
 ```bash
-brew install curl ffmpeg python@3.10 node@16 pnpm
+brew install gcc curl ffmpeg python@3.10 node@16 pnpm
 ```
 
 4. Update `.bashrc`:
