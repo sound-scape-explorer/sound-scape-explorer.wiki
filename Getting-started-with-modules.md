@@ -1,6 +1,12 @@
 # Getting started with modules
 
-This tutorial will guide you through using the 3 modules shipped with SSE.
+This tutorial will guide you through using the 3 modules shipped with SSE:
+
+| Module       | Description                                                                      |
+| ------------ | -------------------------------------------------------------------------------- |
+| `Processing` | The actions responsible for processing your audio files.                         |
+| `Front`      | The user interface running in the web browser.                                   |
+| `Audio`      | The web server to provide audio files in order to play them back in the browser. |
 
 ## Requirements
 
