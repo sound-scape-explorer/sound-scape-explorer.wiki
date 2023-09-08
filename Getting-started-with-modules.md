@@ -1,79 +1,81 @@
-# Getting started with Ubuntu
+# Getting started with modules
 
-## Compatibility
+This tutorial will guide you through using the 3 modules shipped with SSE.
 
-- [ ] Ubuntu 20.04
-- [x] Ubuntu 22.04
+## Requirements
 
-## Installing requirements
+- System requirements installed.
+- SSE modules installed.
+- Shell window ready and located at the `sound-scape-explorer-v*` directory.
 
-1. Open a terminal.
-2. Install external libraries:
+## `Processing` module
 
-```bash
-sudo apt install curl ffmpeg hdf5-tools -y
-```
+Start with `pnpm process<space>` and drag and drop your `YAML` file to the
+shell window then press `Enter`.
 
-3. Install `Python`:
-
-```bash
-sudo apt install software-properties-common -y && \
-sudo add-apt-repository ppa:deadsnakes/ppa && \
-sudo apt install python3.10 python3.10-distutils python3.10-dev python3-pip -y && \
-curl -sS https://bootstrap.pypa.io/get-pip.py | python3.10
-```
-
-4. Update `.bashrc`:
+Example:
 
 ```bash
-sudo update-alternatives --install /usr/bin/python python /usr/bin/python3.10 0 && \
-echo "alias python=python3.10" >> ~/.bashrc && \
-echo "alias pip=pip3" >> ~/.bashrc && \
-source ~/.bashrc
+pnpm process C:/path/to.yaml
 ```
 
-5. Install `Node.js`:
+You will get the menu below.
+
+Use you `arrow` and `Enter` keys to navigate through it.
 
 ```bash
-sudo apt update && \
-sudo apt install -y ca-certificates curl gnupg && \
-sudo mkdir -p /etc/apt/keyrings && \
-curl -fsSL https://deb.nodesource.com/gpgkey/nodesource-repo.gpg.key | sudo gpg --dearmor -o /etc/apt/keyrings/nodesource.gpg && \
-echo "deb [signed-by=/etc/apt/keyrings/nodesource.gpg] https://deb.nodesource.com/node_16.x nodistro main" | sudo tee /etc/apt/sources.list.d/nodesource.list && \
-sudo apt update && \
-sudo apt install nodejs -y
+👋 Welcome to SoundScape Explorer!
+
+┏━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ File    ┃ Path                                      ┃
+┡━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ config  │ relative/or/absolute/path/to/config.xlsx  │
+│ storage │ relative/or/absolute/path/to/storage.h5   │
+└─────────┴───────────────────────────────────────────┘
+? Choose your action  (Use arrow keys)
+ ❯ Refresh configuration
+   Run extractions and aggregations
+   Run reductions
+   ---------------
+   Run computation UMAPs and mean distances matrix (needed for autocluster)
+   Purge computation UMAPs and mean distances matrix
+   ---------------
+   Run autoclusters
+   Run trajectories
+   Run digests
+   ---------------
+   Run all
+   Export dataframe as .csv
+   Export computation UMAPs as .npy
+   Export mean distances matrix as .npy
+   Repack storage with `h5repack` (UNIX only)
+   ---------------
+   Quit
 ```
 
-6. Install `pnpm`:
+## `Audio` and `Front` modules
+
+### `audio` command
+
+Serve `Audio` module on port [5531](http://localhost:5531)
 
 ```bash
-sudo npm -g i pnpm
+pnpm audio -- relative/or/absolute/path/to/audio/folder
 ```
 
-## Installing SSE
+### `front` command
 
-1. Create an `SSE` folder somewhere on your hard disk.
-2. Download `Source code (zip)` from the [latest release page](https://github.com/sound-scape-explorer/sound-scape-explorer/releases/latest).
-3. Extract the zip file into the freshly created `SSE` folder.
-4. Open the extracted application folder `sound-scape-explorer-v*`.
-5. Open a terminal and navigate to the `SSE` folder.
-   - You can use `cd` command followed by a `<space>` then drag and drop the
-     `SSE` folder icon from your file explorer to the terminal. Press `Enter` to
-     change directory.
-6. Enter the command `pnpm i`.
-7. Run `pnpm install:front`.
-8. Enter the command `pnpm install:processing`. If you get an `nvidia-*`
-   error, please use the command `pnpm install:processing:cpu`.
+Serve `Front` module on port [5530](http://localhost:5530)
 
-## Running a campaign
+```bash
+pnpm front
+```
 
-1. Open the `SSE` folder in a file explorer.
-2. Copy back to your `SSE` folder the `new-campaign` folder located in
-   `sound-scape-explorer-v*/examples/campaigns`
-3. Rename the `new-campaign` folder to whatever you want. This folder contains two template files.
-4. Open your campaign folder and edit the `Excel` and `YAML` files.
-5. Open a terminal and navigate to the `SSE` folder.
-6. Type `pnpm process<space>` then drag and drop your `YAML` file to the shell
-   window then press `Enter`.
-7. You can now start the `Processing`, `Audio` and `Front` modules. Open the
-   [modules wiki](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/Getting-started-with-modules).
+### `audio:front` command
+
+You can serve both `Front` and `Audio` modules at the same time
+
+```bash
+pnpm audio:front -- relative/or/absolute/path/to/audio/folder
+pnpm audio:front:windows -- Z:\audio_folder_example
+```
