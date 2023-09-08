@@ -176,6 +176,7 @@ possible size.
 > **Note**
 >
 > This command is only available on UNIX systems at the moment.
+>
 > On Debian based distributions, install it with
 >
 > ```bash
