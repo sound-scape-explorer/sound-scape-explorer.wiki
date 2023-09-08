@@ -8,7 +8,7 @@
 ## Installing requirements
 
 1. Open a terminal.
-2. Install useful libraries:
+2. Install external libraries:
 
 ```bash
 sudo apt install curl ffmpeg hdf5-tools -y
