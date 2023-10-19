@@ -1,4 +1,4 @@
-# Getting started with Windows
+# Install and update on Windows
 
 - [Home](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki)
 - [Install requirements](#install-requirements)

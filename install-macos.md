@@ -1,4 +1,4 @@
-# Getting started with MacOS
+# Install and update on macOS
 
 - [Home](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki)
 - [Install requirements](#install-requirements)
