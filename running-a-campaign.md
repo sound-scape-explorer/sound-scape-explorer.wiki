@@ -28,9 +28,10 @@
    window then press `Enter`.
 7. You should get the processing menu displaying.
 8. To run a whole campaign, select `Run All` then `Quit` when computations are over.
-9. You can now start [Audio](http://localhost:5531) and [Front](http://localhost:5530) modules:
+9. You can now start [Audio](http://localhost:5531) and
+   [Front](http://localhost:5530) modules:
 
-TODO: Simplify this command
+- [ ] TODO: Simplify this command
 
 ```powershell
 pnpm audio:front:windows -- Z:\audio_folder_example
@@ -47,7 +48,7 @@ pnpm audio:front:windows -- Z:\audio_folder_example
 6. Type `pnpm process<space>` then drag and drop your `YAML` file to the shell
    window then press `Enter`.
 7. You can now start the `Processing`, `Audio` and `Front` modules. Open the
-   [modules wiki](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/Getting-started-with-modules).
+   [modules guide](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/modules-guide).
 
 ## macOS
 
@@ -61,5 +62,4 @@ pnpm audio:front:windows -- Z:\audio_folder_example
 6. Type `pnpm process<space>` then drag and drop your `YAML` file to the shell
    window then press `Enter`.
 7. You can now start the `Processing`, `Audio` and `Front` modules. Open the
-   [modules
-   wiki](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/Getting-started-with-modules).
+   [modules guide](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/modules-guide).
