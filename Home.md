@@ -2,9 +2,9 @@
 
 ## Installation / Update
 
-- [Getting started with MacOS](/Getting-started-with-MacOS.md)
-- [Getting started with Ubuntu](/Getting-started-with-Ubuntu.md)
-- [Getting started with Windows](/Getting-started-with-Windows.md)
+- [Getting started with MacOS](Getting-started-with-MacOS.md)
+- [Getting started with Ubuntu](Getting-started-with-Ubuntu.md)
+- [Getting started with Windows](Getting-started-with-Windows.md)
 
 ## Use
 
