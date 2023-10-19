@@ -1,18 +1,19 @@
 # Getting started with MacOS
 
+- [Home](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki)
+- [Install requirements](#install-requirements)
+- [Install or update SSE](#install-or-update-sse)
+
 ## Compatibility
 
 - [x] macOS 14
 
-## Installing package manager
+## Install requirements
 
-Go to [brew.sh](https://brew.sh/) and follow the instructions to install
-Homebrew.
-
-## Installing requirements
-
-1. Open a terminal.
-2. Install external libraries:
+1. Go to [brew.sh](https://brew.sh/) and follow the instructions to install
+   Homebrew.
+2. Open a terminal.
+3. Install external libraries:
 
 ```bash
 brew install gcc curl ffmpeg python@3.10 node@16 pnpm
@@ -26,7 +27,7 @@ echo "alias pip=pip3" >> ~/.bashrc && \
 source ~/.bashrc
 ```
 
-## Installing SSE
+## Install or update SSE
 
 1. Create a new folder named `SSE` somewhere on your hard disk.
 2. Download the latest `Source code (zip)` under _Assets_ from the [latest release page](https://github.com/sound-scape-explorer/sound-scape-explorer/releases/latest).
