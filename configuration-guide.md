@@ -1,7 +1,7 @@
 # Configuration guide
 
 - [Home](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki)
-- [Project folder](#projectfol)
+- [Project folder](#project-folder)
 - [Excel file](#excel-file)
 - [YAML file](#yaml-file)
 - [Final steps](#final-steps)
