@@ -1,4 +1,4 @@
-# Getting started with modules
+# Modules guide
 
 This tutorial will guide you through using the 3 modules shipped with SSE:
 
@@ -14,7 +14,9 @@ This tutorial will guide you through using the 3 modules shipped with SSE:
 - SSE modules installed.
 - Shell window ready and located at the `sound-scape-explorer-v*` directory.
 
+- [ ] TODO: Insert graphical presentation to use for publishing
+
 ## User guides
 
-- [Processing module user guide](/processing-module-user-guide.md)
-- [Audio and Front modules user guide](/audio-and-front-modules-user-guide.md)
+- [Processing module user guide](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/processing-module-user-guide)
+- [Audio and Front modules user guide](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/audio-and-front-modules-user-guide)
