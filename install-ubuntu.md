@@ -1,11 +1,15 @@
 # Getting started with Ubuntu
 
+- [Home](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki)
+- [Install requirements](#install-requirements)
+- [Install or update SSE](#install-or-update-sse)
+
 ## Compatibility
 
 - [ ] Ubuntu 20.04
 - [x] Ubuntu 22.04
 
-## Installing requirements
+## Install requirements
 
 1. Open a terminal.
 2. Install `curl` and `ffmpeg`:
@@ -50,7 +54,7 @@ sudo apt install nodejs -y
 sudo npm -g i pnpm
 ```
 
-## Installing SSE
+## Install or update SSE
 
 1. Create an `SSE` folder somewhere on your hard disk.
 2. Download `Source code (zip)` from the [latest release page](https://github.com/sound-scape-explorer/sound-scape-explorer/releases/latest).
@@ -64,16 +68,3 @@ sudo npm -g i pnpm
 7. Run `pnpm install:front`.
 8. Enter the command `pnpm install:processing`. If you get an `nvidia-*`
    error, please use the command `pnpm install:processing:cpu`.
-
-## Running a campaign
-
-1. Open the `SSE` folder in a file explorer.
-2. Copy back to your `SSE` folder the `new-campaign` folder located in
-   `sound-scape-explorer-v*/examples/campaigns`
-3. Rename the `new-campaign` folder to whatever you want. This folder contains two template files.
-4. Open your campaign folder and edit the `Excel` and `YAML` files.
-5. Open a terminal and navigate to the `SSE` folder.
-6. Type `pnpm process<space>` then drag and drop your `YAML` file to the shell
-   window then press `Enter`.
-7. You can now start the `Processing`, `Audio` and `Front` modules. Open the
-   [modules wiki](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/Getting-started-with-modules).
