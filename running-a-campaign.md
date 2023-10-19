@@ -1,5 +1,10 @@
 # Running a campaign
 
+- [Home](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki)
+- [Windows](#windows)
+- [Ubuntu](#ubuntu)
+- [macOS](#macos)
+
 ## Windows
 
 1. Open the `SSE` folder in a file explorer.
