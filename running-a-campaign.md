@@ -24,6 +24,19 @@ TODO: Simplify this command
 pnpm audio:front:windows -- Z:\audio_folder_example
 ```
 
+## Ubuntu
+
+1. Open the `SSE` folder in a file explorer.
+2. Copy back to your `SSE` folder the `new-campaign` folder located in
+   `sound-scape-explorer-v*/examples/campaigns`
+3. Rename the `new-campaign` folder to whatever you want. This folder contains two template files.
+4. Open your campaign folder and edit the `Excel` and `YAML` files.
+5. Open a terminal and navigate to the `SSE` folder.
+6. Type `pnpm process<space>` then drag and drop your `YAML` file to the shell
+   window then press `Enter`.
+7. You can now start the `Processing`, `Audio` and `Front` modules. Open the
+   [modules wiki](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/Getting-started-with-modules).
+
 ## macOS
 
 1. Open your `SSE` folder in Finder.
