@@ -1,6 +1,12 @@
-# Getting started with configuration
+# Configuration guide
 
-### Project folder
+- [Home](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki)
+- [Project folder](#projectfol)
+- [Excel file](#excel-file)
+- [YAML file](#yaml-file)
+- [Final steps](#final-steps)
+
+## Project folder
 
 - Create a folder on your system where you will be storing your files.
 
@@ -10,7 +16,7 @@ You will download two files. One Excel and one YAML.
 >
 > You can also copy the folder `new-campaign` from the `examples/campaigns` folder.
 
-### Excel file
+## Excel file
 
 Download the [configuration template](https://github.com/sound-scape-explorer/sound-scape-explorer/raw/main/examples/campaigns/new-campaign/config.xlsx)
 and set up your project!
@@ -20,13 +26,13 @@ how to fill this configuration file.
 
 Tabs that you should be editing are colored in **yellow**.
 
-### YAML file
+## YAML file
 
 Once your configuration done, you will need to download the [YAML configuration
 file](https://github.com/sound-scape-explorer/sound-scape-explorer/raw/main/examples/campaigns/new-campaign/sse.yaml)
 and specify both file paths.
 
-### End
+## Final steps
 
 Once your configuration file is completed and your YAML file ready, you can
 start processing your audio files.
