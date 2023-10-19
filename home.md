@@ -2,9 +2,9 @@
 
 ## Installation / Update
 
-- [Getting started with Windows](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/install-windows)
-- [Getting started with Ubuntu](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/install-ubuntu)
-- [Getting started with MacOS](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/install-macos)
+- [Install and update on Windows](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/install-windows)
+- [Install and update on Ubuntu](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/install-ubuntu)
+- [Install and update on macOS](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/install-macos)
 
 ## Use
 
