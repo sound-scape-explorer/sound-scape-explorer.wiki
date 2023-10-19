@@ -2,7 +2,7 @@
 
 - [Home](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki)
 - [Install requirements](#install-requirements)
-- [Install / Update SSE](#install-update-sse)
+- [Install or update SSE](#install-or-update-sse)
 
 ## Compatibility
 
@@ -52,7 +52,7 @@ choco install ffmpeg curl pnpm -y
     will take about 6 Gb of data.
 12. Once installed, you can close the Visual Studio Build Tools window.
 
-## Install / Update SSE
+## Install or update SSE
 
 > **Note**
 >
