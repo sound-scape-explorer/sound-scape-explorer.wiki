@@ -1,5 +1,11 @@
 # `Processing` module guide
 
+- [Home](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki)
+- [Run](#run)
+- [Commands](#commands)
+
+## Run
+
 Start with `pnpm process<space>` and drag and drop your `YAML` file to the
 shell window then press `Enter`.
 
@@ -43,7 +49,7 @@ Use you `arrow` and `Enter` keys to navigate through it.
    Quit
 ```
 
-## Available commands
+## Commands
 
 - [Refresh configuration](#refresh-configuration-command)
 - [Run extractions and aggregations](#run-extractions-and-aggregations-command)
