@@ -9,7 +9,7 @@
 ## Use
 
 - [Running a campaign](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/running-a-campaign)
-- [Getting started with configuration](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/configuration-guide)
-- [Getting started with modules](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/modules-guide)
+- [Configuration guide](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/configuration-guide)
+- [Modules presentation](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/modules-presentation)
   - [Processing module user guide](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/processing-module-user-guide)
   - [Audio and Front modules user guide](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/audio-and-front-modules-user-guide)
