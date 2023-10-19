@@ -1,9 +1,16 @@
 # Running a campaign
 
 - [Home](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki)
+- [Requirements](#requirements)
 - [Windows](#windows)
 - [Ubuntu](#ubuntu)
 - [macOS](#macos)
+
+## Requirements
+
+- System requirements installed.
+- SSE modules installed.
+- Shell window ready and located at the `sound-scape-explorer-v*` directory.
 
 ## Windows
 
