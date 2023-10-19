@@ -1,11 +1,15 @@
 # Getting started with Windows
 
+- [Home](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki)
+- [Install requirements](#install-requirements)
+- [Install / Update SSE](#install-update-sse)
+
 ## Compatibility
 
 - [x] Windows 10
 - [x] Windows 11
 
-## Installing requirements
+## Install requirements
 
 1. Open the start menu with the `Windows` button on your keyboard and type
    `PowerShell` then right-click on the PowerShell icon and
@@ -48,7 +52,7 @@ choco install ffmpeg curl pnpm -y
     will take about 6 Gb of data.
 12. Once installed, you can close the Visual Studio Build Tools window.
 
-## Installing SSE
+## Install / Update SSE
 
 > **Note**
 >
@@ -65,16 +69,3 @@ choco install ffmpeg curl pnpm -y
 8. Enter the command `pnpm install:processing`. If you get an `nvidia-*`
    error, please use the command `pnpm install:processing:cpu`.
 9. Close the shell.
-
-## Side notes
-
-### Opening a campaign on a new computer
-
-- Verify path to audio folder in the `Excel` file.
-- Verify path to your excel file in the `YAML` file.
-- Verify path to your storage file in the `YAML` file.
-
-### Updating the application
-
-When using a new version of the application (via new zip file), you will need
-to start the [installing SSE](#installing-sse) from step 2.
