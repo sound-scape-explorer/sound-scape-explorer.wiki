@@ -20,10 +20,14 @@ sudo apt install curl ffmpeg hdf5-tools -y
 
 3. Install `Python`:
 
+> **Note**
+>
+> Press `Enter` when you are prompted to add the apt repository.
+
 ```bash
 sudo apt install software-properties-common -y && \
 sudo add-apt-repository ppa:deadsnakes/ppa && \
-sudo apt install python3.10 python3.10-distutils python3.10-dev python3-pip -y && \
+sudo apt install python3.10 python3.10-distutils python3.10-dev python3-pip python3.10-venv -y && \
 curl -sS https://bootstrap.pypa.io/get-pip.py | python3.10
 ```
 
