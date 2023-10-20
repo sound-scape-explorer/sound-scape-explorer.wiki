@@ -10,3 +10,16 @@
 
 When using a new version of the application (via new zip file), you will need
 to start the [installing SSE](#installing-sse) from step 2.
+
+## venv
+
+```bash
+# bash
+. venv/bin/activate
+
+# fish
+source venv/bin/activate.fish
+
+# powershell
+.\venv\bin\Activate.ps1
+```
