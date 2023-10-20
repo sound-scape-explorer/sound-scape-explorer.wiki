@@ -31,6 +31,15 @@ Set-ExecutionPolicy RemoteSigned
 choco install python3 --version=3.10.13 -y
 ```
 
+> **Note**
+>
+> If you have a prior version of Python and want to uninstall it. Run the
+> following command
+
+```powershell
+choco uninstall python3
+```
+
 6. Install `Node.js`:
 
 ```powershell
