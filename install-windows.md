@@ -75,6 +75,6 @@ choco install ffmpeg curl pnpm -y
 5. Right click on `start-windows-shell.ps1` and `Run with PowerShell`.
 6. Enter the command `pnpm i`.
 7. Run `pnpm install:front`.
-8. Enter the command `pnpm install:processing`. If you get an `nvidia-*`
-   error, please use the command `pnpm install:processing:cpu`.
+8. Enter the command `pnpm install:processing:windows`. If you get an `nvidia-*`
+   error, please use the command `pnpm install:processing:cpu:windows`.
 9. Close the shell.

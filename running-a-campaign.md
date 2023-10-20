@@ -1,5 +1,7 @@
 # Running a campaign
 
+- [ ] TODO: Add `sse` cli documentation
+
 - [Home](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki)
 - [Requirements](#requirements)
 - [Windows](#windows)
@@ -24,14 +26,12 @@
 5. Go to your `sound-scape-explorer-VERSION` and run with right click
    `start-windows-shell.ps1`
    Answer YES if execution-policy is warning you that the script might be unsafe
-6. Type `pnpm process<space>` then drag and drop your `YAML` file to the shell
-   window then press `Enter`.
+6. Type `pnpm process:windows` followed by a `<space>` then drag and drop your
+   `YAML` file to the shell window then press `Enter`.
 7. You should get the processing menu displaying.
 8. To run a whole campaign, select `Run All` then `Quit` when computations are over.
 9. You can now start [Audio](http://localhost:5531) and
    [Front](http://localhost:5530) modules:
-
-- [ ] TODO: Simplify this command
 
 ```powershell
 pnpm audio:front:windows -- Z:\audio_folder_example
