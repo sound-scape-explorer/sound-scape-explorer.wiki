@@ -21,5 +21,5 @@ to start the [installing SSE](#installing-sse) from step 2.
 source venv/bin/activate.fish
 
 # powershell
-.\venv\bin\Activate.ps1
+.\venv\Scripts\activate
 ```
