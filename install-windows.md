@@ -28,7 +28,7 @@ Set-ExecutionPolicy RemoteSigned
 5. Install `Python`:
 
 ```powershell
-choco install python3 --version=3.10.13 -y
+choco install python3 --version=3.10.11 -y
 ```
 
 > **Note**
