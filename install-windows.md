@@ -57,16 +57,15 @@ choco install ffmpeg curl pnpm -y
 
 ## Install or update SSE
 
-> **Note**
->
-> - If you have warnings about privileges, keep allowing.
-> - If you are updating SSE, start from step 2.
-
-1. Download the latest `Source code (zip)` under _Assets_ from the [latest release page](https://github.com/sound-scape-explorer/sound-scape-explorer/releases/latest).
-2. Open the extracted folder `sound-scape-explorer-VERSION`.
-3. Double click on `start.bat`.
-4. Enter the command `pnpm i`.
-5. Run `pnpm install:front`.
-6. Enter the command `pnpm install:processing:windows`. If you get an `nvidia-*`
-   error, please use the command `pnpm install:processing:cpu:windows`.
-7. Close the shell.
+1. Open the [latest release page](https://github.com/sound-scape-explorer/sound-scape-explorer/releases/latest) in a new tab.
+2. Download the latest `Source code (zip)` under _Assets_ from the [latest release page](https://github.com/sound-scape-explorer/sound-scape-explorer/releases/latest).
+3. Scroll to _Assets_.
+4. Download the `Source code (zip)` file.
+5. Extract the downloaded archive (Extract here).
+6. Open the extracted folder `sound-scape-explorer-VERSION`.
+7. Double click on `start.bat`. Wait for `venv` creation if needed.
+8. Enter command `pnpm i`.
+9. Enter command `pnpm install:front`.
+10. Enter command `pnpm install:processing:windows`. If you get an `nvidia-*`
+    error, please use command `pnpm install:processing:cpu:windows`.
+11. Close the shell.

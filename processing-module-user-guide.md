@@ -6,13 +6,18 @@
 
 ## Run
 
-Start with `pnpm process<space>` and drag and drop your `YAML` file to the
+> **Note**:
+>
+> Your python virtual environment must be activated!
+> Find related documentation in [running a campaign](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/running-a-campaign)
+
+Type `sse` followed by a `<space>` then drag and drop your `YAML` file to the
 shell window then press `Enter`.
 
 Example:
 
 ```bash
-pnpm process C:/path/to.yaml
+sse C:/path/to.yaml
 ```
 
 You will get the menu below.
