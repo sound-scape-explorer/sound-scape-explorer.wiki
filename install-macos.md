@@ -19,6 +19,8 @@
 brew install gcc curl ffmpeg python@3.10 node@16 pnpm
 ```
 
+- [ ] TODO: Test with `venv`
+
 4. Update `.bashrc`:
 
 ```bash

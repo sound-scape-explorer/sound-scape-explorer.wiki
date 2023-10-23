@@ -22,16 +22,15 @@
 3. Go back to your `SSE` folder and paste your `new-campaign` folder then
    rename it to whatever you want.
 4. Open your campaign folder and edit the `Excel` and `YAML` files.
-   ADD DETAILS
-5. Go to your `sound-scape-explorer-VERSION` and run with right click
-   `start-windows-shell.ps1`
-   Answer YES if execution-policy is warning you that the script might be unsafe
-6. Type `pnpm process:windows` followed by a `<space>` then drag and drop your
-   `YAML` file to the shell window then press `Enter`.
+   [ ] TODO: Add details
+5. Go to your `sound-scape-explorer-VERSION` and double click on `start.bat`
+6. Type `sse` followed by a `<space>` then drag and drop your `YAML` file to the shell window then press `Enter`.
 7. You should get the processing menu displaying.
 8. To run a whole campaign, select `Run All` then `Quit` when computations are over.
 9. You can now start [Audio](http://localhost:5531) and
    [Front](http://localhost:5530) modules:
+
+- [ ] TODO: Fix audio hosting problems on Windows when path contains spaces
 
 ```powershell
 pnpm audio:front:windows -- Z:\audio_folder_example
