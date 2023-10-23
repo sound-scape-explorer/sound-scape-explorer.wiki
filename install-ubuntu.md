@@ -6,7 +6,7 @@
 
 ## Compatibility
 
-- [ ] Ubuntu 20.04
+- [x] Ubuntu 20.04
 - [x] Ubuntu 22.04
 
 ## Install requirements
