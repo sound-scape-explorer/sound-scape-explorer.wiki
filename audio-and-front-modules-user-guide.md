@@ -1,5 +1,7 @@
 # `Audio` & `Front` modules user guide
 
+- [ ] TODO: Fix audio hosting problems on Windows when path contains spaces
+
 - [Home](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki)
 - [audio:front](#audiofront-command)
 - [audio](#audio-command)
@@ -10,8 +12,11 @@
 You can serve both `Front` and `Audio` modules at the same time
 
 ```bash
-pnpm audio:front -- relative/or/absolute/path/to/audio/folder
+# Windows
 pnpm audio:front:windows -- Z:\audio_folder_example
+
+# Ubuntu / macOS
+pnpm audio:front -- relative/or/absolute/path/to/audio/folder
 ```
 
 ## `audio` command
