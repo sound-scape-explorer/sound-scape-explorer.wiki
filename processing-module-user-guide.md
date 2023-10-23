@@ -9,15 +9,20 @@
 > **Note**:
 >
 > Your python virtual environment must be activated!
-> Find related documentation in [running a campaign](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/running-campaigns)
+>
+> Find related documentation in [running campaigns](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/running-campaigns)
 
-Type `sse` followed by a `<space>` then drag and drop your `YAML` file to the
-shell window then press `Enter`.
+In a shell window, type `sse` followed by a `<space>` then drag and drop your
+`YAML` file to the shell window then press `Enter`.
 
 Example:
 
 ```bash
+# Windows
 sse C:/path/to.yaml
+
+# Ubuntu / macOS
+sse path/to/file.yaml
 ```
 
 You will get the menu below.
