@@ -1,6 +1,4 @@
-# Running a campaign
-
-- [ ] TODO: Add `sse` cli documentation
+# Running campaigns
 
 - [Home](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki)
 - [Requirements](#requirements)

@@ -1,8 +1,8 @@
-# Install and update on Windows
+# Installing requirements on Windows
 
 - [Home](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki)
+- [Compatibility](#compatibility)
 - [Install requirements](#install-requirements)
-- [Install or update SSE](#install-or-update-sse)
 
 ## Compatibility
 
@@ -54,18 +54,4 @@ choco install ffmpeg curl pnpm -y
 10. Tick `Desktop development with C++` and press `Install`. The installation
     will take about 6 Gb of data.
 11. Once installed, you can close the Visual Studio Build Tools window.
-
-## Install or update SSE
-
-1. Open the [latest release page](https://github.com/sound-scape-explorer/sound-scape-explorer/releases/latest) in a new tab.
-2. Download the latest `Source code (zip)` under _Assets_ from the [latest release page](https://github.com/sound-scape-explorer/sound-scape-explorer/releases/latest).
-3. Scroll to _Assets_.
-4. Download the `Source code (zip)` file.
-5. Extract the downloaded archive (Extract here).
-6. Open the extracted folder `sound-scape-explorer-VERSION`.
-7. Double click on `start.bat`. Wait for `venv` creation if needed.
-8. Enter command `pnpm i`.
-9. Enter command `pnpm install:front`.
-10. Enter command `pnpm install:processing:windows`. If you get an `nvidia-*`
-    error, please use command `pnpm install:processing:cpu:windows`.
-11. Close the shell.
+12. You can now [install SSE](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/installing-or-updating-sse).

@@ -1,8 +1,8 @@
-# Install and update on macOS
+# Installing requirements on macOS
 
 - [Home](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki)
+- [Compatibility](#compatibility)
 - [Install requirements](#install-requirements)
-- [Install or update SSE](#install-or-update-sse)
 
 ## Compatibility
 
@@ -29,18 +29,4 @@ echo "alias pip=pip3" >> ~/.bashrc && \
 source ~/.bashrc
 ```
 
-## Install or update SSE
-
-1. Create a new folder named `SSE` somewhere on your hard disk.
-2. Download the latest `Source code (zip)` under _Assets_ from the [latest release page](https://github.com/sound-scape-explorer/sound-scape-explorer/releases/latest).
-3. Extract the zip file into the freshly created `SSE` folder.
-4. Open the extracted application folder `sound-scape-explorer-VERSION`.
-5. Open a new terminal and navigate to your `SSE` folder.
-   - You can use `cd` command followed by a `<space>` then drag and drop the
-     `sound-scape-explorer-VERSION` folder icon from your file explorer to the
-     terminal. Press `Enter` to change directory.
-6. Enter the command `pnpm i`.
-7. Enter the command `pnpm install:front`.
-8. Enter the command `pnpm install:processing`. If you get an `nvidia-*` error,
-   please use the command `pnpm install:processing:cpu`.
-9. Close the terminal.
+5. You can now [install SSE](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/intalling-or-updating-sse).
