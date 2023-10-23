@@ -68,8 +68,8 @@ sudo npm -g i pnpm
 4. Open the extracted application folder `sound-scape-explorer-VERSION`.
 5. Open a terminal and navigate to the `SSE` folder.
    - You can use `cd` command followed by a `<space>` then drag and drop the
-     `sound-scape-explorer-VERSION` folder icon from your file explorer to the terminal. Press `Enter` to
-     change directory.
+     `sound-scape-explorer-VERSION` folder icon from your file explorer to the
+     terminal. Press `Enter` to change directory.
 6. Enter the command `pnpm i`.
 7. Run `pnpm install:front`.
 8. Enter the command `pnpm install:processing`. If you get an `nvidia-*`
