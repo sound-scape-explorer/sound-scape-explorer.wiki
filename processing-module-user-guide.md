@@ -19,7 +19,7 @@ Example:
 
 ```bash
 # Windows
-sse C:/path/to.yaml
+sse C:\to\file.yaml
 
 # Ubuntu / macOS
 sse path/to/file.yaml
