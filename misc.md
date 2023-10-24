@@ -1,17 +1,12 @@
 # Side notes
 
-## Opening a campaign on a new computer
+## Available audio formats
 
-- Verify path to audio folder in the `Excel` file.
-- Verify path to your excel file in the `YAML` file.
-- Verify path to your storage file in the `YAML` file.
+- `wav`
+- `mp3`
+- `flac`
 
-## Updating the application
-
-When using a new version of the application (via new zip file), you will need
-to start the [installing SSE](#installing-sse) from step 2.
-
-## venv
+## Python `venv` activation
 
 ```bash
 # bash
