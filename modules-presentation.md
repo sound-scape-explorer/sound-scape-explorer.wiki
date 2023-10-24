@@ -12,5 +12,12 @@ There are 3 modules shipped with SSE:
 
 ## User guides
 
+> **Warning**
+>
+> You must have a shell pointing to folder `sound-scape-explorer-VERSION` and
+> active python virtual environment.
+>
+> Find related documentation in [running campaigns](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/running-campaigns)
+
 - [Processing module user guide](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/processing-module-user-guide)
 - [Audio and Front modules user guide](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/audio-and-front-modules-user-guide)

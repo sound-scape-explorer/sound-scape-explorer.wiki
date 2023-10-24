@@ -6,12 +6,6 @@
 
 ## Run
 
-> **Note**:
->
-> Your python virtual environment must be activated!
->
-> Find related documentation in [running campaigns](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/running-campaigns)
-
 In a shell window, type `sse` followed by a `<space>` then drag and drop your
 `YAML` file to the shell window then press `Enter`.
 
