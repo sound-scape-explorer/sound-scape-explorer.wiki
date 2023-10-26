@@ -1,5 +1,11 @@
 # Modules presentation
 
+- [Modules](#modules)
+- [Architecture](#architecture)
+- [User guides](#user-guides)
+
+## Modules
+
 There are 3 modules shipped with SSE:
 
 | Module       | Description                                                                      |
@@ -8,7 +14,9 @@ There are 3 modules shipped with SSE:
 | `Front`      | The user interface running in the web browser.                                   |
 | `Audio`      | The web server to provide audio files in order to play them back in the browser. |
 
-- [ ] TODO: Insert graphical presentation to use for publishing
+## Architecture
+
+![](https://raw.githubusercontent.com/sound-scape-explorer/sound-scape-explorer/main/assets/architecture.png)
 
 ## User guides
 
