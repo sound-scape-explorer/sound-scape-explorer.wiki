@@ -3,9 +3,27 @@
 - [ ] TODO: Fix audio hosting problems on Windows when path contains spaces
 
 - [Home](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki)
+- [sse_front](#ssefront-command)
 - [audio:front](#audiofront-command)
 - [audio](#audio-command)
 - [front](#front-command)
+
+## `sse_front` command
+
+This is the most simple command to service both modules but is only available
+if have installed the `Processing` module.
+
+On an active `venv` shell window, type the following to start both services
+(replace the path to your configuration file by drag and dropping the file
+Excel icon into your shell):
+
+```bash
+# Windows
+sse_front C:\path\to\config.xlsx
+
+# Ubuntu / macOS
+sse_front /path/to/config.xlsx
+```
 
 ## `audio:front` command
 
