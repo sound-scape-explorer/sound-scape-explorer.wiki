@@ -35,7 +35,7 @@ You can serve both `Front` and `Audio` modules at the same time
 pnpm audio:front:windows Z:\audio_folder_example
 
 # Ubuntu / macOS
-pnpm audio:front -- relative/or/absolute/path/to/audio/folder
+pnpm audio:front relative/or/absolute/path/to/audio/folder
 ```
 
 ## `audio` command
