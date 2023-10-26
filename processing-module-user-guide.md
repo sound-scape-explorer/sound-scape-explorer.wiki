@@ -6,17 +6,19 @@
 
 ## Run
 
-In a shell window, type `sse` followed by a `<space>` then drag and drop your
-`YAML` file to the shell window then press `Enter`.
+1. Open a shell window. (Double click `start.bat` on Windows or use `cd` on Ubuntu / macOS).
+2. Type `sse` followed by a `<space>`.
+3. Drag and drop your `Excel` file to the shell window.
+4. Press `Enter`.
 
 Example:
 
 ```bash
 # Windows
-sse C:\to\file.yaml
+sse C:\to\file.xlsx
 
 # Ubuntu / macOS
-sse path/to/file.yaml
+sse path/to/file.xlsx
 ```
 
 You will get the menu below.

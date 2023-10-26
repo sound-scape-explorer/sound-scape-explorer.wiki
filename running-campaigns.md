@@ -14,7 +14,7 @@
 
 1. Copy the example folder `new-campaign` located in `sound-scape-explorer-VERSION/examples/campaigns`.
 2. Paste the example folder where you want and rename it.
-3. Open your campaign folder and edit the `Excel` and `YAML` files.
+3. Open your campaign folder and edit the `.xlsx` configuration file.
 4. In your `sound-scape-explorer-VERSION` folder, double click on `start.bat`.
 5. You can now use [SSE modules](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/modules-presentation).
 
@@ -22,7 +22,7 @@
 
 1. Copy the example folder `new-campaign` located in `sound-scape-explorer-VERSION/examples/campaigns`.
 2. Rename the folder to whatever you want.
-3. Open your campaign folder and edit the `Excel` and `YAML` files.
+3. Open your campaign folder and edit the `.xlsx` configuration file.
 4. Open a terminal.
 5. Type `cd` followed by a `<space>` and the path to the `sound-scape-explorer-VERSION`.
 6. Enter command `. venv/bin/activate`.
