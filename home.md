@@ -1,5 +1,11 @@
 # Documentation
 
+Welcome to SoundScapeExplorer documentation!
+
+Here is a quick overview of the main flow of the app:
+
+![](https://raw.githubusercontent.com/sound-scape-explorer/sound-scape-explorer/main/assets/flow.png)
+
 ## Installation / Update
 
 - [Installing requirements on Windows](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/install-windows)
