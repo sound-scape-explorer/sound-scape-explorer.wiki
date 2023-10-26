@@ -10,8 +10,9 @@
 
 ## `sse_front` command
 
-This is the most simple command to service both modules but is only available
-if have installed the `Processing` module.
+> `sse_front` is only available if you have installed the `Processing` module.
+
+This is the quickest command to start both `Audio` and `Front` modules.
 
 On an active `venv` shell window, type the following to start both services
 (replace the path to your configuration file by drag and dropping the file
