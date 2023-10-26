@@ -22,6 +22,8 @@ Here is a quick overview of the main flow of the app:
 
 [Configuration guide](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/configuration-guide)
 
+[Online version](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/online-version)
+
 ## Modules
 
 [Modules presentation](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/modules-presentation)
