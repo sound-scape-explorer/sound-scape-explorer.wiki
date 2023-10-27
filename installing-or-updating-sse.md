@@ -4,6 +4,15 @@
 - [Windows](#windows)
 - [Ubuntu / macOS](#ubuntu-macos)
 
+> **Note**
+>
+> You can install all modules at once by using these variantes:
+>
+> - `pnpm install:all`
+> - `pnpm install:all:windows`
+> - `pnpm install:all:cpu`
+> - `pnpm install:all:cpu:windows`
+
 ## Windows
 
 1. Open the [latest release page](https://github.com/sound-scape-explorer/sound-scape-explorer/releases/latest) in a new tab.
