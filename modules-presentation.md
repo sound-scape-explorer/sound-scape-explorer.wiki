@@ -3,7 +3,7 @@
 - [Modules](#modules)
 - [Architecture](#architecture)
 - [User guides](#user-guides)
-- [Tools](#tools)
+  - [Tools](#tools)
 
 ## Modules
 
