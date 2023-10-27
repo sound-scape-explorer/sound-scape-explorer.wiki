@@ -6,7 +6,7 @@
 
 > **Note**
 >
-> You can install all modules at once by using these variantes:
+> You can install all modules at once by using these variants:
 >
 > - `pnpm install:all`
 > - `pnpm install:all:windows`
