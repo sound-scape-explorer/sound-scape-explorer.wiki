@@ -27,5 +27,10 @@ There are 3 modules shipped with SSE:
 >
 > Find related documentation in [running campaigns](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/running-campaigns)
 
-- [Processing module user guide](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/processing-module-user-guide)
-- [Audio and Front modules user guide](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/audio-and-front-modules-user-guide)
+[Processing module user guide](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/processing-module-user-guide)
+
+[Audio and Front modules user guide](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/audio-and-front-modules-user-guide)
+
+### Tools
+
+[Extracting .xlsx from .h5](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/extracting-xlsx-from-h5)
