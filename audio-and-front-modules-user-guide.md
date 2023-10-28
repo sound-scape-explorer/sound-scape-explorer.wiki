@@ -33,6 +33,9 @@ sse_front C:\path\to\config.xlsx
 sse_front /path/to/config.xlsx
 ```
 
+After pressing `<Enter>`, both modules will start and your default browser will
+open.
+
 ## `audio:front` command
 
 You can serve both `Front` and `Audio` modules at the same time
