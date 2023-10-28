@@ -3,10 +3,17 @@
 - [ ] TODO: Fix audio hosting problems on Windows when path contains spaces
 
 - [Home](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki)
+- [Compatibility](#compatibility)
 - [sse_front](#ssefront-command)
 - [audio:front](#audiofront-command)
 - [audio](#audio-command)
 - [front](#front-command)
+
+## Compatibility
+
+While the web app is compatible with most browsers, we experienced random
+issues with Firefox on Windows 11 and Safari on macOS Monterey. Thus, we
+recommend using Chrome.
 
 ## `sse_front` command
 
