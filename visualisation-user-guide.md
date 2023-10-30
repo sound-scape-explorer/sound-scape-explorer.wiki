@@ -4,7 +4,7 @@
 
 - [Home](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki)
 - [Compatibility](#compatibility)
-- [sse_front](#ssefront-command)
+- [sse_vis](#ssevis-command)
 - [audio:front](#audiofront-command)
 - [audio](#audio-command)
 - [front](#front-command)
@@ -15,9 +15,9 @@ While the web app is compatible with most browsers, we experienced random
 issues with Firefox on Windows 11 and Safari on macOS Monterey. Thus, we
 recommend using Chrome.
 
-## `sse_front` command
+## `sse_vis` command
 
-> `sse_front` is only available if you have installed the `Processing` module.
+> `sse_vis` is only available if you have installed the `Processing` module.
 
 This is the quickest command to start both `Audio` and `Front` modules.
 
@@ -27,10 +27,10 @@ Excel icon into your shell):
 
 ```bash
 # Windows
-sse_front C:\path\to\config.xlsx
+sse_vis C:\path\to\config.xlsx
 
 # Ubuntu / macOS
-sse_front /path/to/config.xlsx
+sse_vis /path/to/config.xlsx
 ```
 
 After pressing `<Enter>`, both modules will start and your default browser will
