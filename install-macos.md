@@ -29,4 +29,4 @@ echo "alias pip=pip3" >> ~/.bashrc && \
 source ~/.bashrc
 ```
 
-5. You can now [install SSE](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/intalling-or-updating-sse).
+5. You can now [install SSE](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/intall-sse).

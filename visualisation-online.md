@@ -1,4 +1,4 @@
-# Online version
+# Visualisation online
 
 - [Home](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki)
 

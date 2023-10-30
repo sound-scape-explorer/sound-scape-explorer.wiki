@@ -1,4 +1,4 @@
-# `Audio` & `Front` modules user guide
+# Visualisation user guide
 
 - [ ] TODO: Fix audio hosting problems on Windows when path contains spaces
 

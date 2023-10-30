@@ -4,7 +4,7 @@ Welcome to **SoundScapeExplorer** documentation!
 
 Here is a quick overview of the main flow of the app:
 
-![](https://raw.githubusercontent.com/sound-scape-explorer/sound-scape-explorer/main/assets/flow.png)
+![flow](https://raw.githubusercontent.com/sound-scape-explorer/sound-scape-explorer/main/assets/flow.png)
 
 ## Getting ready
 
@@ -14,7 +14,7 @@ Here is a quick overview of the main flow of the app:
 
 [Installing requirements on macOS](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/install-macos)
 
-[Installing or updating **SoundScapeExplorer**](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/installing-or-updating-sse)
+[Installing or updating **SoundScapeExplorer**](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/install-sse)
 
 ## User guides
 
@@ -22,6 +22,20 @@ Here is a quick overview of the main flow of the app:
 
 [Configuration guide](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/configuration-guide)
 
-[Online version](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/online-version)
-
 [Modules presentation](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/modules-presentation)
+
+- [Processing user guide](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/processing-user-guide)
+
+- [Visualisation user guide](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/visualisation-user-guide)
+
+## Additional resources
+
+[Visualisation online](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/visualisation-online)
+
+[Extracting .xlsx from .h5](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/extracting-xlsx-from-h5)
+
+[Discord](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/discord)
+
+[Audio formats](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/audio-formats)
+
+[Python `venv` activation](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/python-venv-activation)

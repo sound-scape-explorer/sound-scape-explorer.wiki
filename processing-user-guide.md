@@ -1,4 +1,4 @@
-# `Processing` module guide
+# Processing user guide
 
 - [Home](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki)
 - [Run](#run)

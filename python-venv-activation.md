@@ -1,12 +1,4 @@
-# Side notes
-
-## Available audio formats
-
-- `wav`
-- `mp3`
-- `flac`
-
-## Python `venv` activation
+# Python `venv` activation
 
 ```bash
 # bash

@@ -59,4 +59,4 @@ sudo npm -g i pnpm
 ```
 
 7. Close the terminal.
-8. You can now [install SSE](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/installing-or-updating-sse).
+8. You can now [install SSE](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/install-sse).
