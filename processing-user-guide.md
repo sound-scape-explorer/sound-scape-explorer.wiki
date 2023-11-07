@@ -2,6 +2,8 @@
 
 - [Home](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki)
 - [Run](#run)
+- [Most frequent use case](#most-frequent-use-case)
+- [Menu](#menu)
 - [Commands](#commands)
 
 ## Run
@@ -20,6 +22,20 @@ sse C:\to\file.xlsx
 # Ubuntu / macOS
 sse path/to/file.xlsx
 ```
+
+## Most frequent use case
+
+If you want to execute all the requested metrics declared in your configuration
+file, please use the `Run All` menu choice.
+
+1. Select `Run All`
+2. Wait for the processing to complete. When the menu displays again, the
+   processing has completed
+3. You can now go further to [visualisation user
+   guide](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/visualisation-user-guide)
+   in order to display your data
+
+## Menu
 
 You will get the menu below.
 

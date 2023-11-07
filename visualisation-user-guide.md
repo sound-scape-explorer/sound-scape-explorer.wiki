@@ -23,12 +23,14 @@ On an active `venv` shell window, type the following to start both services
 (replace the path to your configuration file by drag and dropping the file
 Excel icon into your shell):
 
+- [ ] Add small video to illustrate the drag and drop and the active `venv`
+
 ```bash
 # Windows
 sse_vis C:\path\to\config.xlsx
 
 # Ubuntu / macOS
-sse_vis /path/to/config.xlsx
+(venv)$> sse_vis /path/to/config.xlsx
 ```
 
 After pressing `<Enter>`, both modules will start and your default browser will

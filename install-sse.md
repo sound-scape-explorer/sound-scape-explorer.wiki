@@ -37,6 +37,9 @@
 5. Open the extracted folder `sound-scape-explorer-VERSION`
 6. Open a new terminal
 7. Type `cd` followed by a `<space>` and the path to the `sound-scape-explorer-VERSION`. (You can also drag and drop the `sound-scape-explorer-VERSION` folder)
+
+- [ ] TODO: Add small video illustrating the drag and drop
+
 8. Enter command `python3.10 -m venv venv`
 9. Enter command `. venv/bin/activate`
 10. Enter command `pnpm i`
