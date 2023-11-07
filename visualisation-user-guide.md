@@ -1,7 +1,5 @@
 # Visualisation user guide
 
-- [ ] TODO: Fix audio hosting problems on Windows when path contains spaces
-
 - [Home](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki)
 - [Compatibility](#compatibility)
 - [sse_vis](#ssevis-command)
