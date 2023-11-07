@@ -43,5 +43,5 @@
 11. Enter command `pnpm install:front`
 12. Enter command `pnpm install:processing`. If you get an `nvidia-*`
     error, please use command `pnpm install:processing:cpu`
-13. Close the shell
+13. Close the terminal
 14. You can now [run a campaign](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/running-campaigns)
