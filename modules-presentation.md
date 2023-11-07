@@ -1,5 +1,6 @@
 # Modules presentation
 
+- [Home](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki)
 - [Modules](#modules)
 - [Architecture](#architecture)
 - [User guides](#user-guides)

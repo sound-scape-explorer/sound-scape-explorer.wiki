@@ -7,6 +7,13 @@
 - [audio](#audio-command)
 - [front](#front-command)
 
+> **Warning**
+>
+> You must have a shell pointing to folder `sound-scape-explorer-VERSION` and
+> active python virtual environment.
+>
+> Find related documentation in [running campaigns](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/running-campaigns)
+
 ## Compatibility
 
 While the web app is compatible with most browsers, we experienced random

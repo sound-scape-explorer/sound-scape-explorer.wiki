@@ -6,6 +6,13 @@
 - [Menu](#menu)
 - [Commands](#commands)
 
+> **Warning**
+>
+> You must have a shell pointing to folder `sound-scape-explorer-VERSION` and
+> active python virtual environment.
+>
+> Find related documentation in [running campaigns](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/running-campaigns)
+
 ## Run
 
 1. Open a shell window. (Double click `start.bat` on Windows or use `cd` on Ubuntu / macOS).
