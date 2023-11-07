@@ -15,33 +15,33 @@
 
 ## Windows
 
-1. Open the [latest release page](https://github.com/sound-scape-explorer/sound-scape-explorer/releases/latest) in a new tab.
-2. Scroll to _Assets_.
-3. Download the `Source code (zip)` file.
-4. Extract the downloaded archive (Extract here).
-5. Open the extracted folder `sound-scape-explorer-VERSION`.
-6. Double click on `start.bat`. Wait for `venv` creation if needed.
-7. Enter command `pnpm i`.
-8. Enter command `pnpm install:front`.
+1. Open the [latest release page](https://github.com/sound-scape-explorer/sound-scape-explorer/releases/latest) in a new tab
+2. Scroll to _Assets_
+3. Download the `Source code (zip)` file
+4. Extract the downloaded archive (Extract here)
+5. Open the extracted folder `sound-scape-explorer-VERSION`
+6. Double click on `start.bat`. Wait for `venv` creation if needed
+7. Enter command `pnpm i`
+8. Enter command `pnpm install:front`
 9. Enter command `pnpm install:processing:windows`. If you get an `nvidia-*`
-   error, please use command `pnpm install:processing:cpu:windows`.
-10. Close the shell.
-11. You can now [run a campaign](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/running-campaigns).
+   error, please use command `pnpm install:processing:cpu:windows`
+10. Close the shell
+11. You can now [run a campaign](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/running-campaigns)
 
 ## Ubuntu / macOS
 
-1. Open the [latest release page](https://github.com/sound-scape-explorer/sound-scape-explorer/releases/latest) in a new tab.
-2. Scroll to _Assets_.
-3. Download the `Source code (zip)` file.
-4. Extract the downloaded archive (Extract here).
-5. Open the extracted folder `sound-scape-explorer-VERSION`.
-6. Open a new terminal.
+1. Open the [latest release page](https://github.com/sound-scape-explorer/sound-scape-explorer/releases/latest) in a new tab
+2. Scroll to _Assets_
+3. Download the `Source code (zip)` file
+4. Extract the downloaded archive (Extract here)
+5. Open the extracted folder `sound-scape-explorer-VERSION`
+6. Open a new terminal
 7. Type `cd` followed by a `<space>` and the path to the `sound-scape-explorer-VERSION`. (You can also drag and drop the `sound-scape-explorer-VERSION` folder)
-8. Enter command `python3.10 -m venv venv`.
-9. Enter command `. venv/bin/activate`.
-10. Enter command `pnpm i`.
-11. Enter command `pnpm install:front`.
+8. Enter command `python3.10 -m venv venv`
+9. Enter command `. venv/bin/activate`
+10. Enter command `pnpm i`
+11. Enter command `pnpm install:front`
 12. Enter command `pnpm install:processing`. If you get an `nvidia-*`
-    error, please use command `pnpm install:processing:cpu`.
-13. Close the shell.
-14. You can now [run a campaign](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/running-campaigns).
+    error, please use command `pnpm install:processing:cpu`
+13. Close the shell
+14. You can now [run a campaign](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/running-campaigns)
