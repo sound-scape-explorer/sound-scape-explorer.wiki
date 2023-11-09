@@ -29,10 +29,10 @@ choco install python3 --version=3.10.11 -y
 >
 > If you have a prior version of Python and want to uninstall it. Run the
 > following command
-
-```powershell
-choco uninstall python3
-```
+>
+> ```powershell
+> choco uninstall python3
+> ```
 
 5. Install `Node.js`:
 
