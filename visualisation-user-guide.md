@@ -43,6 +43,10 @@ sse_vis C:\path\to\config.xlsx
 After pressing `<Enter>`, both modules will start and your default browser will
 open.
 
+> **Note**
+>
+> You can also use `sse_viz` or `viz` as aliases to the `sse_vis` command.
+
 ## `audio:front` command
 
 You can serve both `Front` and `Audio` modules at the same time
