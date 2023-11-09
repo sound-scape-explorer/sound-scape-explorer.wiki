@@ -7,12 +7,9 @@
 ## Compatibility
 
 - [x] macOS 14
-- [ ] macOS Ventura 13.2.1
-  - Requires [Xcode command line tools](#xcode-command-line-tools)
+- [x] macOS Ventura 13.2.1
 
 ## Install requirements
-
-`xcode-select --install`
 
 1. Go to [brew.sh](https://brew.sh/) and follow the instructions to install
    Homebrew
@@ -23,19 +20,18 @@
 brew install gcc curl ffmpeg python@3.10 node@16 pnpm
 ```
 
-4. Update `.bashrc`:
+4. Update your `$PATH`:
 
 ```bash
-echo "alias python=python3.10" >> ~/.bashrc && \
-echo "alias pip=pip3" >> ~/.bashrc && \
-source ~/.bashrc
+echo 'export PATH="/usr/local/opt/node@16/bin:$PATH" >> ~/.profile'
 ```
 
 5. You can now [install SSE](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/install-sse)
 
 ## Xcode command line tools
 
-On macOS Ventura, you will need to install Xcode command line tools:
+If you encounter problems installing Homebrew, you need to install Xcode
+command line tools.
 
 > **Note**
 >
