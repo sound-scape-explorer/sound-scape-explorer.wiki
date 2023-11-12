@@ -1,5 +1,7 @@
 # Misc
 
+- [Home](./)
+
 ## Configuration file
 
 ### Label properties
