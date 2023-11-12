@@ -8,7 +8,7 @@ Here is a quick overview of the main flow of the app:
 
 ## Getting ready
 
-[Installing requirements on Windows](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/install-windows)
+[Installing requirements on Windows](./install-windows)
 
 [Installing requirements on Ubuntu](https://github.com/sound-scape-explorer/sound-scape-explorer/wiki/install-ubuntu)
 
